@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+*.log
+error_log.txt
+
+# Backups
+BACKUP_*/
+*_backup.py
+*_before_*.py
+*_broken.py
+*_with_encoding_issue.py
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local backup requirements
+requirements_before_render*.txt
+
+# Local error logs
+error_log.txt
+
+# Downloaded original dataset archive (processed data is included)
+ml-latest-small.zip
+
+# Duplicate extracted dataset
+data/raw/temp/

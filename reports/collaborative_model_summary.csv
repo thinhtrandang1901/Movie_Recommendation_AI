@@ -1,0 +1,10 @@
+﻿Parameter,Value
+Algorithm,User-Based Collaborative Filtering
+Similarity,Cosine Similarity
+Number of users,610
+Number of movies,9724
+Train size,80668
+Test size,20168
+K neighbors,20
+MAE,0.6705762407567579
+RMSE,0.8871162781417204

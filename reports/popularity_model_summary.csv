@@ -1,0 +1,6 @@
+﻿Parameter,Value
+Algorithm,Popularity-Based with Bayesian Weighted Rating
+Total movies,9724
+Global average rating,3.501556983616962
+Minimum rating threshold,4.0
+Recommended movies,20

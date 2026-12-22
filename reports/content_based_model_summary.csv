@@ -1,0 +1,6 @@
+﻿Metric,Value
+Algorithm,Content-Based Filtering
+Total movies,9742
+Number of genre features,19
+Similarity metric,Cosine Similarity
+Feature representation,TF-IDF
